@@ -10,6 +10,16 @@ A high-performance Bash script designed for DevOps teams and system administrato
 
 The script scans zone files (`.db`), queries the configured nameservers, cross-validates records to spot propagation discrepancies or desync, optionally validates domain registration via WHOIS, and outputs structured reports (Table, JSON, CSV).
 
+## Quick start
+
+```bash
+git clone https://github.com/sr00t3d/named-check-mx-zones.git
+cd named-check-mx-zones && chmod +x check-mx-zones.sh
+./check-mx-zones.sh -D example.com --auth -a   # check one domain; without -D it scans /var/named
+```
+
+All options and examples are listed below.
+
 ## 🚀 Features (v1.2.0)
 
 * **Concurrent Multi-Threaded Scanning (`-j, --jobs`):** Drastically accelerates execution across hundreds or thousands of domains using concurrent background worker jobs.
