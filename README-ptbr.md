@@ -10,6 +10,17 @@ Um script Bash moderno e de alta performance projetado para administradores de s
 
 O script analisa os arquivos de zona (`.db`), consulta os nameservers configurados, faz validação cruzada para detectar divergências de propagação ou desync, suporta verificação de registro de domínio via WHOIS e gera relatórios estruturados (Tabela, JSON, CSV).
 
+
+## Início rápido
+
+```bash
+git clone https://github.com/sr00t3d/named-check-mx-zones.git
+cd named-check-mx-zones && chmod +x check-mx-zones.sh
+./check-mx-zones.sh -D example.com --auth -a   # confere um domínio; sem -D varre /var/named
+```
+
+Todas as opções e exemplos estão abaixo.
+
 ## 🚀 Funcionalidades (v1.2.0)
 
 * **Varredura Concorrente Multi-Thread (`-j, --jobs`):** Acelera drasticamente a auditoria em frotas com centenas ou milhares de domínios utilizando processamento concorrente em segundo plano.
